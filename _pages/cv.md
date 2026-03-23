@@ -9,14 +9,35 @@ redirect_from:
 
 {% include base_path %}
 
-Formation
+
+Enseignement
 ======
-* **Doctorat en Physique** · ENS de Lyon · 2021–2024  
-* **Diplôme de l’ENS de Lyon** (Majeure Physique, Mineure Informatique) · 2017–2021  
-* **Master Systèmes Complexes** · ENS de Lyon · 2020–2021  
-* **Master FEADéP Physique (enseignement)** · ENS de Lyon · 2019–2020  
-* **Licence Sciences de la Matière (L3–M1)** · ENS de Lyon · 2017–2019  
-* **CPGE MPSI/MP\*** · Lycée Michel Montaigne, Bordeaux · 2015–2017  
+
+<p style="margin-left: 40px"><b>PRAG · Université Grenoble Alpes (Valence)</b>
+<br>Enseignement en Licence 1, 2 et 3 (Sciences Drôme Ardèche)
+<br>Responsable des UE de Mécanique (S1–S2), Électromagnétisme (S3), Énergétique (S4)
+<br><i>2025 — …</i></p>
+
+<p style="margin-left: 40px"><b>ATER · Université Jean Monnet</b>
+<br>Enseignement en GEII et classe préparatoire intégrée Télécom
+<br>TP : électronique, robotique, informatique
+<br>TD : mesure physique, électronique
+<br><i>2024 — 2025</i></p>
+
+<p style="margin-left: 40px"><b>Doctorant avec mission d’enseignement · ENS de Lyon</b>
+<br>Formation à l’agrégation (FEADéP)
+<br>Encadrement de TP, évaluations orales, tutorat
+<br><i>2021 — 2024</i></p>
+
+<p style="margin-left: 40px"><b>Examinateur CPGE (colles)</b>
+<br>Lycées Lazaristes, Assomption Bellevue, Fauriel, Vernet
+<br>Physique et mathématiques (PC, MP*, MPII, PCSI)
+<br><i>2018 — …</i></p>
+
+<p style="margin-left: 40px"><b>Tuteur bénévole · Association Enseigner</b>
+<br>Soutien scolaire en sciences pour lycéens
+<br><i>2017 — 2021</i></p>
+
 
 Recherche
 ======
@@ -50,34 +71,16 @@ Publications
 <br>Nature Communications · Premier auteur
 <br><i>Septembre 2024</i></p>
 
-Enseignement
+
+Formation
 ======
+* **Doctorat en Physique** · ENS de Lyon · 2021–2024  
+* **Diplôme de l’ENS de Lyon** (Majeure Physique, Mineure Informatique) · 2017–2021  
+* **Master Systèmes Complexes** · ENS de Lyon · 2020–2021  
+* **Master FEADéP Physique (enseignement)** · ENS de Lyon · 2019–2020  
+* **Licence Sciences de la Matière (L3–M1)** · ENS de Lyon · 2017–2019  
+* **CPGE MPSI/MP\*** · Lycée Michel Montaigne, Bordeaux · 2015–2017  
 
-<p style="margin-left: 40px"><b>PRAG · Université Grenoble Alpes (Valence)</b>
-<br>Enseignement en Licence 1, 2 et 3 (Sciences Drôme Ardèche)
-<br>Responsable des UE de Mécanique (S1–S2) et Électromagnétisme (S3)
-<br>Interventions en Physique Générale, Énergétique et Mécanique Quantique
-<br><i>2025 — …</i></p>
-
-<p style="margin-left: 40px"><b>ATER · Université Jean Monnet</b>
-<br>Enseignement en GEII et classe préparatoire intégrée Télécom
-<br>TP : électronique, robotique, informatique
-<br>TD : mesure physique, électronique
-<br><i>2024 — 2025</i></p>
-
-<p style="margin-left: 40px"><b>Doctorant avec mission d’enseignement · ENS de Lyon</b>
-<br>Formation à l’agrégation (FEADéP)
-<br>Encadrement de TP, évaluations orales, tutorat
-<br><i>2021 — 2024</i></p>
-
-<p style="margin-left: 40px"><b>Examinateur CPGE (colles)</b>
-<br>Lycées Lazaristes, Assomption Bellevue, Fauriel, Vernet
-<br>Physique et mathématiques (PC, MP*, MPII, PCSI)
-<br><i>2018 — …</i></p>
-
-<p style="margin-left: 40px"><b>Tuteur bénévole · Association Enseigner</b>
-<br>Soutien scolaire en sciences pour lycéens
-<br><i>2017 — 2021</i></p>
 
 Compétences
 ======
@@ -100,7 +103,7 @@ Engagement associatif
 <p style="margin-left: 40px"><b>Musicien et chef d’orchestre</b>
 <br>Direction de fanfares et ensembles
 <br>Tubiste (orchestre symphonique)
-<br>Étudiant en jazz (Conservatoire Massenet, Saint-Étienne)
+<br>Étudiant en jazz (Conservatoire de Saint-Étienne, Jazz Action Valence)
 <br><i>2017 — …</i></p>
 
 <p style="margin-left: 40px"><b>Vice-président · Association Confér’ENS</b>
